@@ -1,0 +1,11 @@
+{
+  "name": "kinelo",
+  "plugins": [
+    {
+      "name": "kinelo",
+      "source": { "source": "local", "path": "./plugins/kinelo" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

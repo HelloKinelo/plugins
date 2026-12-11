@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kinelo",
+  "version": "0.2.5",
+  "description": "Use Kinelo to ground work in your organization's current context.",
+  "author": {
+    "name": "Kinelo"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Kinelo",
+        "shortDescription": "Your organization's context",
+        "longDescription": "Use Kinelo to ground work in your organization's current context.",
+        "developerName": "Kinelo",
+        "category": "Productivity",
+        "websiteURL": "https://www.kinelo.com",
+        "privacyPolicyURL": "https://www.kinelo.com/privacy",
+        "termsOfServiceURL": "https://www.kinelo.com/terms",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png",
+        "supportURL": "https://www.kinelo.com"
+      }
+    }
+  }
+}

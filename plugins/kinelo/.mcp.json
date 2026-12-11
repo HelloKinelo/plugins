@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kinelo": {
+      "type": "http",
+      "url": "https://platform.kinelo.com/mcp"
+    }
+  }
+}
