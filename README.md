@@ -10,7 +10,7 @@ This plugin connects Claude, ChatGPT and Codex to Kinelo. Each person signs in w
 
 - **Claude Code:** `claude plugin marketplace add HelloKinelo/plugins`, then `claude plugin install kinelo@kinelo`
 - **Codex:** `codex plugin marketplace add HelloKinelo/plugins`, then `codex plugin add kinelo@kinelo`, then `codex mcp login kinelo`
-- **Claude organizations:** an Owner uploads `kinelo-<version>.zip` from this repo's [Releases](https://github.com/HelloKinelo/plugins/releases) as a plugin.
-- **ChatGPT workspaces:** an admin imports `HelloKinelo/plugins` as a plugin marketplace, which picks up new versions on its own, or uploads `kinelo-<version>.zip` from [Releases](https://github.com/HelloKinelo/plugins/releases).
+- **Claude organizations:** an Owner downloads [kinelo.zip](https://github.com/HelloKinelo/plugins/releases/latest/download/kinelo.zip) and uploads it in Organization settings → Plugins & skills.
+- **ChatGPT workspaces:** an admin imports `HelloKinelo/plugins` as a plugin marketplace, which picks up new versions on its own, or uploads [kinelo.zip](https://github.com/HelloKinelo/plugins/releases/latest/download/kinelo.zip).
 
 [Privacy](https://www.kinelo.com/privacy) · [Terms](https://www.kinelo.com/terms)

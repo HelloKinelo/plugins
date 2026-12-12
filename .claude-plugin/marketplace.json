@@ -1,11 +1,13 @@
 {
   "name": "kinelo",
-  "owner": { "name": "Kinelo" },
+  "owner": {
+    "name": "Kinelo"
+  },
   "description": "Use Kinelo to ground work in your organization's current context.",
   "plugins": [
     {
       "name": "kinelo",
-      "source": "./plugins/kinelo",
+      "source": "./",
       "description": "Use Kinelo to ground work in your organization's current context."
     }
   ]
