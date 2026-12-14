@@ -1,6 +1,6 @@
 {
   "name": "kinelo",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "description": "Use Kinelo to ground work in your organization's current context.",
   "author": { "name": "Kinelo" },
   "license": "MIT",
